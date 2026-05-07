@@ -1,9 +1,10 @@
 [project]
 name = "shona-f5-tts"
 version = "0.1.0"
-description = "Add your description here"
+description = "Clean Modal-based F5-TTS training and publishing pipeline for Shona speech synthesis"
 readme = "README.md"
-requires-python = ">=3.11"
-dependencies = [
-    "modal>=1.4.2",
-]
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.uv]
+package = false
